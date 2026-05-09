@@ -11,7 +11,6 @@ export default function RecipientSelector() {
     label: "",
   });
   const [relationSelected, setRelationSelected] = useState("");
-  console.log(relationSelected);
 
   return (
     <div className="mt-10">
@@ -34,14 +33,13 @@ export default function RecipientSelector() {
         ))}
       </ul>
       {category.id == "family" && (
-        <ul className="grid grid-cols-5 gap-3 mt-3">
+        <ul className="grid grid-cols-4 gap-3 mt-3">
           {relations.map((relation) => (
             <Button
               key={relation.id}
               variant={
                 relationSelected == relation.label ? "default" : "secondary"
               }
-              className="w-32"
               onClick={() => setRelationSelected(relation.label)}
             >
               {relation.label}

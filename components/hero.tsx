@@ -8,7 +8,7 @@ export default function Hero({ onClick }: { onClick: () => void }) {
       <h1 className="text-5xl font-heading">
         ¿No sabes{" "}
         <span className="bg-yellow-300/70 dark:bg-yellow-400/90 px-1">
-          qué regalar
+          Qué Regalar
         </span>
         ?
       </h1>

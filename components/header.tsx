@@ -6,7 +6,7 @@ export default function Header() {
     <header className="mb-14">
       <div className="flex items-center justify-between">
         <Link href="/" className="text-xl font-heading">
-          ¿Que Regalar?
+          ¿Qué Regalar?
         </Link>
         <ThemeToggle />
       </div>
