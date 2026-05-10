@@ -15,12 +15,12 @@ export default function RecipientSelector() {
   return (
     <div className="mt-10">
       <p className="font-mono text-sm">¿Para quien es el regalo?</p>
-      <ul className="flex items-center gap-3 mt-3">
+      <ul className="md:flex grid sm:grid-cols-3 grid-cols-2 items-center gap-3 mt-3">
         {recipientCategories.map((recipient) => (
           <Button
             key={recipient.id}
             variant={category.id == recipient.id ? "default" : "secondary"}
-            className="w-32"
+            className="md:w-32"
             onClick={() => {
               setCategory({ id: recipient.id, label: recipient.label });
 
@@ -33,7 +33,7 @@ export default function RecipientSelector() {
         ))}
       </ul>
       {category.id == "family" && (
-        <ul className="grid grid-cols-4 gap-3 mt-3">
+        <ul className="grid md:grid-cols-4 sm:grid-cols-3 grid-cols-2 gap-3 mt-3">
           {relations.map((relation) => (
             <Button
               key={relation.id}
